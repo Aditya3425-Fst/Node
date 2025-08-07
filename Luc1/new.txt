@@ -1,0 +1,4 @@
+ls
+
+node --version
+git --version
