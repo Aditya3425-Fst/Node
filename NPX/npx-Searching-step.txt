@@ -1,0 +1,3 @@
+step to follow 
+1. Search for package.json inn current working directory . 
+2. 
